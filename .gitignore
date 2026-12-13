@@ -1,0 +1,13 @@
+# Secrets: never commit your real API key
+.env
+
+# Local database and exports
+*.db
+*.sqlite3
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
